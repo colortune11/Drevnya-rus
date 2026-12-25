@@ -1,0 +1,140 @@
+/* Общий вид страниц */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #faf6ed;
+  color: #332921;
+  font: 18px/1.55 Georgia, "Liberation Serif", serif;
+}
+
+header, footer {
+  background: #652f25;
+  color: white;
+  text-align: center;
+  padding: 14px;
+}
+
+nav a, nav button, footer a {
+  display: inline-block;
+  margin: 4px 10px;
+  color: white;
+}
+
+nav a { text-decoration: none; }
+nav a:hover, nav .active { text-decoration: underline; }
+nav button { padding: 0; border: 0; background: none; }
+footer p { margin: 3px; overflow-wrap: anywhere; }
+
+main {
+  width: 90%;
+  max-width: 1000px;
+  margin: 30px auto 50px;
+}
+
+h1, h2, h3 { color: #652f25; line-height: 1.25; }
+h1 { font-size: 34px; text-align: center; }
+h2 { font-size: 26px; margin: 30px 0 12px; }
+h3 { font-size: 21px; margin-bottom: 5px; }
+p { margin: 10px 0 16px; }
+a { color: #81371f; }
+li { margin-bottom: 8px; }
+
+/* Главная страница */
+.panorama { width: 100%; display: block; }
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.cards a {
+  background: white;
+  border: 1px solid #d6c6ab;
+  text-align: center;
+  text-decoration: none;
+  padding-bottom: 10px;
+  font-size: 16px;
+  color: #53473d;
+}
+
+.cards img { width: 100%; }
+.cards b { font-size: 18px; color: #652f25; }
+.cards a:hover { border-color: #652f25; }
+
+/* Статьи */
+article { border-top: 1px solid #c8b699; margin-top: 28px; }
+article img { float: left; width: 38%; margin: 0 24px 12px 0; }
+#catalog a { display: inline-block; margin-right: 14px; }
+details { margin: 15px 0; }
+summary { color: #652f25; cursor: pointer; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 10px; border: 1px solid #bba888; text-align: left; }
+th { background: #f0e5d1; }
+
+/* Кнопки и формы */
+button, input, select {
+  font: inherit;
+  max-width: 100%;
+  padding: 5px 10px;
+  margin: 4px 4px 4px 0;
+}
+
+button { cursor: pointer; }
+dialog { width: 440px; max-width: 90%; border: 1px solid #652f25; }
+dialog h2 { margin-top: 0; }
+dialog button { margin-left: 10px; }
+
+/* Карта, музыка и видео */
+audio { display: block; width: 100%; max-width: 520px; }
+
+canvas, video {
+  display: block;
+  width: 100%;
+  max-width: 720px;
+  margin: 15px auto;
+}
+
+/* Рельеф и реки лежат под точками городов. */
+canvas {
+  cursor: pointer;
+  background: url(../images/map.webp) center / 100% 100%;
+}
+
+.caption { text-align: center; font-size: 15px; }
+video { max-height: 75vh; background: #211b16; }
+
+@media (max-width: 900px) {
+  .cards { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 580px) {
+  body { font-size: 16px; }
+  h1 { font-size: 27px; }
+  h2 { font-size: 23px; }
+  nav a, nav button { margin: 4px 6px; }
+  .cards { grid-template-columns: 1fr; }
+  article img { float: none; width: 100%; margin: 0; }
+  th, td { padding: 5px; font-size: 14px; overflow-wrap: anywhere; }
+}
+
+/* Поиск по статьям и значки закладок */
+#filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: end;
+}
+
+#filters label { flex: 1 1 205px; min-width: 0; }
+#filters input, #filters select { display: block; width: 100%; }
+#filters button, #filters input, #filters select { height: 44px; margin: 0; }
+#filters button[type="submit"], .save[aria-pressed="true"] {
+  background: #652f25;
+  border: 1px solid #652f25;
+  color: white;
+}
+
+button svg { width: 1em; height: 1em; margin-right: 5px; vertical-align: -0.15em; }
+
+footer p a { margin: 0; }

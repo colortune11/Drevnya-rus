@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Карта городов и рек</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script defer src="../js/contacts.js"></script>
+  <script defer src="../js/lucide.js"></script>
+  <script defer src="../js/bookmarks.js"></script>
+  <script defer src="../js/cities.js"></script>
+  <script defer src="../js/distance.js"></script>
+  <script defer src="../js/map.js"></script>
+</head>
+<body data-folder="">
+  <header id="top">
+    <nav>
+      <a href="../index.html">Главная</a>
+      <a href="peoples.html">Народы</a>
+      <a href="life.html">Быт и нравы</a>
+      <a href="timeline.html">Хронология</a>
+      <a href="map.html" class="active">Карта</a>
+      <a href="../index.html#video">Видео</a>
+      <a href="../index.html#music">Музыка</a>
+      <button id="open">Закладки (<span id="count">0</span>)</button>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Карта городов и рек</h1>
+    <p>Нажмите на город или выберите его из списка, чтобы узнать, какой народ жил в этой местности.</p>
+    <label>Город <select id="city"></select></label>
+    <canvas id="chart" width="1320" height="1200" aria-label="Карта восьми городов. Для выбора с клавиатуры используйте список над картой."></canvas>
+    <p class="caption">На карте показаны современные реки, озёра и рельеф. Границы древних земель не показаны.</p>
+    <h2 id="land"></h2>
+    <p id="place"></p>
+    <a id="read">Читать о народе</a>
+
+    <h2>Расстояние по прямой</h2>
+    <label>Откуда
+      <select id="from">
+        <option value="">Выберите город</option>
+      </select>
+    </label>
+    <button id="geo">Расстояние от меня</button>
+    <p id="result" role="status"></p>
+  </main>
+
+  <footer></footer>
+
+  <dialog id="bookmarks">
+    <h2>Закладки</h2>
+    <div id="list"></div>
+    <form method="dialog"><button id="close">Закрыть</button></form>
+  </dialog>
+</body>
+</html>

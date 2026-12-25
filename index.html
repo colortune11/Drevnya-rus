@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Быт и нравы разных народов в Древней Руси</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/contacts.js"></script>
+  <script defer src="js/lucide.js"></script>
+  <script defer src="js/bookmarks.js"></script>
+  <script defer src="js/media.js"></script>
+</head>
+<body data-folder="pages/">
+  <header id="top">
+    <nav>
+      <a href="index.html" class="active">Главная</a>
+      <a href="pages/peoples.html">Народы</a>
+      <a href="pages/life.html">Быт и нравы</a>
+      <a href="pages/timeline.html">Хронология</a>
+      <a href="pages/map.html">Карта</a>
+      <a href="index.html#video">Видео</a>
+      <a href="index.html#music">Музыка</a>
+      <button id="open">Закладки (<span id="count">0</span>)</button>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Быт и нравы разных народов в Древней Руси</h1>
+    <img class="panorama" src="images/river.jpg" alt="Лодки у пристани и деревянные дома на берегу">
+    <p>Как жили люди на Руси в IX–XIII веках? О работе и праздниках, одежде и семейных обычаях рассказывают летописи, письма на бересте и находки археологов.</p>
+
+    <h2>Народы и земли</h2>
+    <div class="cards">
+      <a href="pages/peoples.html#slovene">
+        <img src="images/view0.jpg" alt="Рыбаки выбирают сеть на озере">
+        <b>Ильменские словене</b><br>
+        Приильменье
+      </a>
+      <a href="pages/peoples.html#krivichi">
+        <img src="images/view1.jpg" alt="Кузнец в мастерской">
+        <b>Кривичи</b><br>
+        Верховья Днепра
+      </a>
+      <a href="pages/peoples.html#merya">
+        <img src="images/view2.jpg" alt="Укреплённое поселение над рекой">
+        <b>Меря</b><br>
+        Озеро Неро
+      </a>
+      <a href="pages/peoples.html#muroma">
+        <img src="images/view3.jpg" alt="Подвески и застёжки на льняной ткани">
+        <b>Мурома</b><br>
+        Нижняя Ока
+      </a>
+      <a href="pages/peoples.html#poliane">
+        <img src="images/view4.jpg" alt="Вечернее свадебное шествие на высоком берегу">
+        <b>Поляне</b><br>
+        Среднее Поднепровье
+      </a>
+      <a href="pages/peoples.html#drevlyane">
+        <img src="images/view5.jpg" alt="Заготовка дров у лесного поселения">
+        <b>Древляне</b><br>
+        Полесье и река Уж
+      </a>
+      <a href="pages/peoples.html#radimichi">
+        <img src="images/view6.jpg" alt="Праздничные игры у реки">
+        <b>Радимичи</b><br>
+        Бассейн Сожа
+      </a>
+      <a href="pages/peoples.html#vyatichi">
+        <img src="images/view7.jpg" alt="Ткачиха за работой в деревянном доме">
+        <b>Вятичи</b><br>
+        Верхняя Ока
+      </a>
+    </div>
+
+    <h2>Краткая хронология</h2>
+    <ul>
+      <li>IX–X века — <a href="pages/peoples.html#merya">Сарское городище и торговые связи мери</a>.</li>
+      <li>Рубеж XI–XII веков — <a href="pages/life.html#letter">письмо новгородки о несостоявшейся встрече</a>.</li>
+      <li>XII век — <a href="pages/life.html#home">дом с двумя печами в Новгороде</a>.</li>
+      <li>1240–1260 годы — <a href="pages/life.html#school">грамота мальчика Онфима</a>.</li>
+    </ul>
+    <a href="pages/timeline.html">Вся хронология</a>
+
+    <h2 id="video">Видео о быте Древней Руси</h2>
+    <!-- Для замены ролика достаточно заменить файл video/video.mp4. -->
+    <video controls playsinline preload="metadata" src="video/video.mp4" aria-labelledby="video">
+      <a href="video/video.mp4">Открыть видео</a>
+    </video>
+
+    <h2 id="music">Музыка «Вечер на Волхове»</h2>
+    <p>Первые такты звучат как перебор гуслей, затем вступает свирель. Это современная стилизация, созданная для сайта.</p>
+    <audio controls preload="metadata" src="audio/volhov.mp3" aria-labelledby="music">
+      <a href="audio/volhov.mp3">Скачать мелодию в MP3</a>
+    </audio>
+  </main>
+
+  <footer></footer>
+
+  <dialog id="bookmarks">
+    <h2>Закладки</h2>
+    <div id="list"></div>
+    <form method="dialog"><button id="close">Закрыть</button></form>
+  </dialog>
+</body>
+</html>
